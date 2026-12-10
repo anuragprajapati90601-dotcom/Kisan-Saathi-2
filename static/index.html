@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kisan Saathi</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>🌾 Kisan Saathi</h1>
+    <p>Fasal ki photo kheenchiye, turant salah paiye</p>
+  </header>
+  <main>
+    <section class="card">
+      <label for="image">Fasal ki photo</label>
+      <input type="file" id="image" accept="image/jpeg,image/png,image/webp" capture="environment">
+      <img id="preview" alt="Selected crop photo" hidden>
+
+      <label for="language">Bhasha</label>
+      <select id="language">
+        <option value="hindi">हिन्दी</option>
+        <option value="english">English</option>
+        <option value="marathi">मराठी</option>
+        <option value="punjabi">ਪੰਜਾਬੀ</option>
+        <option value="gujarati">ગુજરાતી</option>
+        <option value="tamil">தமிழ்</option>
+        <option value="telugu">తెలుగు</option>
+        <option value="bengali">বাংলা</option>
+      </select>
+
+      <label for="state">Rajya (mandi bhaav ke liye)</label>
+      <input type="text" id="state" maxlength="40" placeholder="jaise: Punjab">
+
+      <button id="analyze" type="button">Jaanch karo</button>
+      <p id="status" role="status"></p>
+    </section>
+
+    <section class="card" id="result" hidden>
+      <h2 id="crop"></h2>
+      <p><strong>Samasya:</strong> <span id="problem"></span></p>
+      <p><strong>Bharosa:</strong> <span id="confidence"></span></p>
+      <h3>Ilaaj</h3>
+      <ol id="steps"></ol>
+      <h3>Gharelu upay</h3>
+      <p id="organic"></p>
+      <p class="warning" id="warning"></p>
+      <h3>Kahan bechein?</h3>
+      <p id="mandi"></p>
+      <button id="speak" type="button">🔊 Sunao</button>
+      <p class="disclaimer" id="disclaimer"></p>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
